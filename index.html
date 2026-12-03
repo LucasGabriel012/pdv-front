@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDV SaaS - Nova venda</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <aside>
+        <h2>🛒 PDV SaaS</h2><small>Ponto de Venda</small>
+        <hr><small>EMPRESA ATUAL</small>
+        <div class="empresa">Loja Exemplo</div>
+        <nav><span>Acesso</span><span>Dashboard</span><span class="ativo">Nova
+                venda</span><span>Produtos</span><span>Histórico</span></nav>
+    </aside>
+    <main>
+        <header>PDV SaaS / Nova venda <strong>Administrador</strong></header>
+        <section class="conteudo">
+            <h1>Nova venda</h1>
+            <p>Selecione produtos, revise os itens e finalize a venda.</p>
+            <div class="painel">
+                <section class="caixa"><input id="busca" placeholder="Buscar produto por nome ou código...">
+                    <div id="categorias" class="botoes"><button
+                            class="ativo">Todos</button><button>Bebidas</button><button>Alimentos</button><button>Higiene</button>
+                    </div>
+                    <div id="produtos" class="produtos"></div>
+                </section>
+                <section class="caixa">
+                    <h2>Itens da venda <small id="contador">0 itens</small></h2>
+                    <div class="tabela">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Produto</th>
+                                    <th>Qtd.</th>
+                                    <th>Preço</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody id="itens"></tbody>
+                        </table>
+                    </div><label for="cliente">Cliente</label><input id="cliente"
+                        placeholder="Consumidor final (opcional)"><label>Forma de pagamento</label>
+                    <div id="pagamentos" class="botoes"><button
+                            class="ativo">Dinheiro</button><button>Cartão</button><button>PIX</button></div>
+                    <div class="total">TOTAL <strong id="total">R$ 0,00</strong></div><button id="finalizar">Finalizar
+                        venda</button>
+                    <p id="mensagem" role="status"></p>
+                </section>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
