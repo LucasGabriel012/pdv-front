@@ -1,0 +1,445 @@
+
+/* =========================================
+   PDV SAAS - TELA DE ACESSO
+   CSS COMPLETO
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f6fc;
+    color: #192640;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.login-page {
+    width: 100%;
+    min-height: 100vh;
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    background-color: #f3f6fc;
+}
+
+/* CABEÇALHO */
+
+.topbar {
+    width: 100%;
+    height: 47px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e4e9f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #71809e;
+    font-size: 16px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+/* LOJA EXEMPLO */
+
+.store-button {
+    background-color: #eaf1ff;
+    color: #3860f5;
+
+    border: none;
+    border-radius: 0 0 15px 15px;
+
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* PERFIL */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-avatar {
+    width: 41px;
+    height: 41px;
+
+    border-radius: 50%;
+    background-color: #e0eaff;
+    color: #3860f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.profile-info strong {
+    font-size: 14px;
+}
+
+.profile-info span {
+    color: #71809e;
+    font-size: 11px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.login-content {
+    width: 100%;
+    max-width: none;
+    padding: 26px 3%;
+
+    flex: 1;
+}
+
+/* TÍTULO */
+
+.page-heading {
+    margin-bottom: 50px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #192640;
+    margin-bottom: 6px;
+}
+
+.page-heading p {
+    font-size: 17px;
+    color: #71809e;
+}
+
+/* CARDS PRINCIPAIS */
+
+.login-cards {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 30px;
+
+    width: 100%;
+}
+
+/* CARD ESQUERDO E DIREITO */
+
+.info-card,
+.form-card {
+    background-color: #ffffff;
+
+    border: 1px solid #dce5f2;
+    border-radius: 15px;
+
+    box-shadow: 0 2px 2px rgba(20, 40, 80, 0.06);
+
+    min-height: 542px;
+}
+
+/* PAINEL AZUL */
+
+.info-card {
+    padding: 30px;
+}
+
+.info-panel {
+    height: 100%;
+    min-height: 479px;
+
+    background-color: #eaf1ff;
+    border-radius: 15px;
+
+    padding: 51px 40px;
+}
+
+.info-panel h2 {
+    font-size: 36px;
+    color: #172748;
+
+    margin-bottom: 13px;
+}
+
+.info-panel > p {
+    font-size: 21px;
+    line-height: 1.45;
+    color: #6d7d9b;
+
+    max-width: 390px;
+}
+
+/* BENEFÍCIOS */
+
+.benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+
+    margin-top: 47px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.benefit-number {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    border-radius: 50%;
+    background-color: #3d61ed;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.benefit-item strong {
+    font-size: 17px;
+    color: #192640;
+}
+
+/* CARD DO FORMULÁRIO */
+
+.form-card {
+    padding: 38px 46px 24px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.form-card h2 {
+    font-size: 32px;
+    color: #192640;
+
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    font-size: 17px;
+    color: #71809e;
+    margin-bottom: 54px;
+}
+
+/* FORMULÁRIO */
+
+.form-card form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CAMPOS */
+
+.form-group {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #192640;
+}
+
+.form-group input {
+    width: 100%;
+    height: 59px;
+
+    border: 1px solid #dce5f2;
+    border-radius: 11px;
+
+    padding: 0 18px;
+
+    font-size: 16px;
+    color: #192640;
+
+    outline: none;
+    background-color: #ffffff;
+
+    transition: border-color 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #71809e;
+}
+
+.form-group input:focus {
+    border-color: #3d61ed;
+}
+
+/* TEXTO DEMONSTRATIVO */
+
+.demo-text {
+    color: #71809e;
+    font-size: 14px;
+
+    margin-top: 2px;
+    margin-bottom: 27px;
+}
+
+/* BOTÃO ENTRAR */
+
+.login-button {
+    width: 100%;
+    height: 63px;
+
+    background-color: #3d61ed;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #3152d5;
+}
+
+/* RODAPÉ DO FORMULÁRIO */
+
+.form-footer {
+    text-align: center;
+    color: #71809e;
+
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* INDICADOR DE PÁGINAS */
+
+.page-indicator {
+    display: flex;
+    justify-content: flex-end;
+
+    padding: 0 5% 27px;
+
+    color: #71809e;
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 900px) {
+
+    .login-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card,
+    .form-card {
+        min-height: auto;
+    }
+
+    .info-panel {
+        min-height: 400px;
+    }
+
+    .page-heading {
+        margin-bottom: 30px;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 550px) {
+
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .topbar-left {
+        font-size: 12px;
+    }
+
+    .topbar-right {
+        gap: 10px;
+    }
+
+    .login-content {
+        padding: 25px 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .info-card {
+        padding: 15px;
+    }
+
+    .info-panel {
+        padding: 35px 22px;
+    }
+
+    .info-panel h2 {
+        font-size: 27px;
+    }
+
+    .info-panel > p {
+        font-size: 17px;
+    }
+
+    .benefit-item strong {
+        font-size: 14px;
+    }
+
+    .form-card {
+        padding: 30px 22px;
+    }
+
+    .form-card h2 {
+        font-size: 27px;
+    }
+}

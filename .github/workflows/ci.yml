@@ -1,0 +1,50 @@
+#deploy no front
+
+name: Deploy PDV
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy na VPS
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          password: ${{ secrets.SSH_PASSWORD }}
+          port: 22
+          script: |
+            if [ "${{ github.ref_name }}" = "main" ]; then
+                DEPLOY_DIR="/var/www/html/production/pdv"
+                BRANCH="main"
+            elif [ "${{ github.ref_name }}" = "develop" ]; then
+                DEPLOY_DIR="/var/www/html/homolog/pdv"
+                BRANCH="develop"
+            else
+                echo "Branch não permitida!"
+                exit 1
+            fi
+
+            mkdir -p "$(dirname "$DEPLOY_DIR")"
+
+            if [ -d "$DEPLOY_DIR/.git" ]; then
+                echo "Atualizando projeto..."
+                cd "$DEPLOY_DIR"
+                git fetch origin "$BRANCH"
+                git reset --hard "origin/$BRANCH"
+            else
+                echo "Clonando projeto..."
+                git clone -b "$BRANCH" https://github.com/LucasGabriel012/pdv-front.git "$DEPLOY_DIR"
+            fi
+
+            echo "Deploy concluído com sucesso!"
+
+##
