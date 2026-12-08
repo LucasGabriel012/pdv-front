@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDV SaaS - Produtos</title>
+    <link rel="stylesheet" href="produtos-style.css">
+    <script src="produtos.script.js" defer></script>
+</head>
+<body>
+    <aside>
+        <div class="logo-area">
+            <div class="icon-logo">🛒</div>
+            <div>
+                <h2>PDV SaaS</h2>
+                <small>Ponto de Venda</small>
+            </div>
+        </div>
+        
+        <div class="empresa-label">EMPRESA ATUAL</div>
+        <div class="empresa-select">Loja Exemplo ⌄</div>
+        
+        <nav>
+            <a href="#">Acesso</a>
+            <a href="#">Dashboard</a>
+            <a href="#">Nova venda</a>
+            <a href="#" class="ativo">Produtos</a>
+            <a href="#">Histórico</a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <small>MVP • MULTIEMPRESA</small>
+        </div>
+    </aside>
+
+    <main>
+        <header>
+            <div class="breadcrumb">PDV SaaS / Produtos</div>
+            <div class="user-profile">
+                <span class="badge-loja">Loja Exemplo</span>
+                <div class="avatar">AD</div>
+                <div class="user-details">
+                    <strong>Administrador</strong>
+                    <small>Conta de teste</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="conteudo">
+            <div class="page-title">
+                <h1>Produtos</h1>
+                <p>Gerencie o catálogo, os preços e o estoque da sua empresa.</p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="search-input">
+                    <input type="text" id="busca" placeholder="Buscar por nome, código ou categoria...">
+                </div>
+                <select id="filtro-categoria">
+                    <option value="">Todas as categorias</option>
+                </select>
+                <button class="btn-primary">+ Novo produto</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>PRODUTO</th>
+                            <th>PREÇO</th>
+                            <th>ESTOQUE</th>
+                            <th>STATUS</th>
+                            <th>AÇÕES</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-produtos">
+                        <!-- Injetado via JS -->
+                    </tbody>
+                </table>
+                <div class="pagination-footer">
+                    <span id="info-paginacao">Carregando...</span>
+                    <div class="pagination">
+                        <span class="active">1</span>
+                        <span>2</span>
+                        <span>3</span>
+                        <span>4</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
