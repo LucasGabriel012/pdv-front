@@ -1,5 +1,5 @@
 // A URL deve apontar para o endereço do seu backend
-const API_URL = 'http://localhost:3000/api/produtos'; 
+const API_URL = 'http://48.217.233.0/produtos'; 
 
 const tbody = document.getElementById('lista-produtos');
 const infoPaginacao = document.getElementById('info-paginacao');
