@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/produtos';
+const API_URL = 'http://48.217.233.0/produtos';
 
 // Produtos carregados da API
 let produtos = [];
