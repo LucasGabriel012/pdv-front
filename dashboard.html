@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDV SaaS - Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Biblioteca de ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Menu lateral -->
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icone">
+                <i data-lucide="shopping-cart"></i>
+            </div>
+
+            <div>
+                <h2>PDV SaaS</h2>
+                <small>Ponto de Venda</small>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Empresa atual -->
+        <div class="empresa-container">
+
+            <small>EMPRESA ATUAL</small>
+
+            <div class="empresa">
+                <i data-lucide="store"></i>
+                <span>Loja Exemplo</span>
+            </div>
+
+        </div>
+
+        <!-- Navegação -->
+        <nav>
+
+            <a href="#">
+                <i data-lucide="user-round"></i>
+                Acesso
+            </a>
+
+            <a href="dashboard.html" class="ativo" aria-current="page">
+                <i data-lucide="layout-dashboard"></i>
+                Dashboard
+            </a>
+
+            <a href="index.html">
+                <i data-lucide="shopping-cart"></i>
+                Nova venda
+            </a>
+
+            <a href="#">
+                <i data-lucide="package"></i>
+                Produtos
+            </a>
+
+            <a href="#">
+                <i data-lucide="history"></i>
+                Histórico
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            PDV SaaS &bull; v1.0
+        </div>
+
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Cabeçalho -->
+        <header class="cabecalho">
+
+            <div class="breadcrumb">
+                <span>PDV SaaS</span>
+                <i data-lucide="chevron-right"></i>
+                <strong>Dashboard</strong>
+            </div>
+
+            <div class="usuario">
+
+                <div class="avatar">
+                    <i data-lucide="user-round"></i>
+                </div>
+
+                <strong>Administrador</strong>
+
+            </div>
+
+        </header>
+
+        <section class="conteudo">
+
+            <!-- Título da página -->
+            <div class="titulo-pagina">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Acompanhe os principais indicadores da sua loja.</p>
+                </div>
+
+                <a href="index.html" class="btn-primario">
+                    <i data-lucide="plus"></i>
+                    Nova venda
+                </a>
+
+            </div>
+
+            <!-- Cards de indicadores -->
+            <section class="indicadores">
+
+                <!-- Faturamento -->
+                <article class="card">
+
+                    <div class="card-topo">
+                        <span>Faturamento hoje</span>
+
+                        <div class="icone azul">
+                            <i data-lucide="wallet"></i>
+                        </div>
+                    </div>
+
+                    <h2>R$ 2.450,00</h2>
+
+                    <small class="crescimento">
+                        <i data-lucide="trending-up"></i>
+                        12% em relação a ontem
+                    </small>
+
+                </article>
+
+                <!-- Vendas realizadas -->
+                <article class="card">
+
+                    <div class="card-topo">
+                        <span>Vendas realizadas</span>
+
+                        <div class="icone verde">
+                            <i data-lucide="shopping-bag"></i>
+                        </div>
+                    </div>
+
+                    <h2>48</h2>
+                    <small>Vendas de hoje</small>
+
+                </article>
+
+                <!-- Produtos ativos -->
+                <article class="card">
+
+                    <div class="card-topo">
+                        <span>Produtos ativos</span>
+
+                        <div class="icone roxo">
+                            <i data-lucide="package"></i>
+                        </div>
+                    </div>
+
+                    <h2>126</h2>
+                    <small>Produtos cadastrados</small>
+
+                </article>
+
+                <!-- Ticket médio -->
+                <article class="card">
+
+                    <div class="card-topo">
+                        <span>Ticket médio</span>
+
+                        <div class="icone laranja">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </div>
+                    </div>
+
+                    <h2>R$ 51,04</h2>
+                    <small>Valor médio por venda</small>
+
+                </article>
+
+            </section>
+
+            <!-- Gráficos -->
+            <section class="graficos">
+
+                <!-- Desempenho de vendas -->
+                <article class="caixa">
+
+                    <div class="caixa-topo">
+
+                        <div>
+                            <h2>Desempenho de vendas</h2>
+                            <p>Últimos 7 dias</p>
+                        </div>
+
+                        <i data-lucide="chart-column"></i>
+
+                    </div>
+
+                    <div class="grafico-barras">
+
+                        <div class="coluna">
+                            <span>R$ 900</span>
+                            <div class="barra" style="--altura: 30%"></div>
+                            <small>Seg</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 1.350</span>
+                            <div class="barra" style="--altura: 45%"></div>
+                            <small>Ter</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 1.200</span>
+                            <div class="barra" style="--altura: 40%"></div>
+                            <small>Qua</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 2.100</span>
+                            <div class="barra" style="--altura: 70%"></div>
+                            <small>Qui</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 1.800</span>
+                            <div class="barra" style="--altura: 60%"></div>
+                            <small>Sex</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 3.000</span>
+                            <div class="barra" style="--altura: 100%"></div>
+                            <small>Sáb</small>
+                        </div>
+
+                        <div class="coluna">
+                            <span>R$ 2.450</span>
+                            <div class="barra destaque" style="--altura: 81.67%"></div>
+                            <small>Dom</small>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Formas de pagamento -->
+                <article class="caixa">
+
+                    <div class="caixa-topo">
+
+                        <div>
+                            <h2>Formas de pagamento</h2>
+                            <p>Distribuição das vendas</p>
+                        </div>
+
+                        <i data-lucide="credit-card"></i>
+
+                    </div>
+
+                    <div class="pagamentos">
+
+                        <div class="grafico-circular">
+
+                            <div class="centro-grafico">
+                                <strong>48</strong>
+                                <small>Vendas</small>
+                            </div>
+
+                        </div>
+
+                        <div class="legenda">
+
+                            <div class="legenda-item">
+                                <span class="ponto pix"></span>
+                                <span>PIX</span>
+                                <strong>50%</strong>
+                            </div>
+
+                            <div class="legenda-item">
+                                <span class="ponto cartao"></span>
+                                <span>Cartão</span>
+                                <strong>30%</strong>
+                            </div>
+
+                            <div class="legenda-item">
+                                <span class="ponto dinheiro"></span>
+                                <span>Dinheiro</span>
+                                <strong>20%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Últimas vendas -->
+            <section class="caixa">
+
+                <div class="caixa-topo">
+
+                    <div>
+                        <h2>Últimas vendas</h2>
+                        <p>Acompanhe as transações mais recentes.</p>
+                    </div>
+
+                    <a href="#" class="link">
+                        Ver histórico
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="tabela">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Venda</th>
+                                <th>Cliente</th>
+                                <th>Horário</th>
+                                <th>Pagamento</th>
+                                <th>Valor</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>#0048</td>
+                                <td>Consumidor final</td>
+                                <td>15:42</td>
+                                <td>
+                                    <span class="metodo-pagamento">
+                                        <i data-lucide="qr-code"></i>
+                                        PIX
+                                    </span>
+                                </td>
+                                <td>R$ 89,90</td>
+                                <td>
+                                    <span class="status">Concluída</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#0047</td>
+                                <td>Consumidor final</td>
+                                <td>15:30</td>
+                                <td>
+                                    <span class="metodo-pagamento">
+                                        <i data-lucide="credit-card"></i>
+                                        Cartão
+                                    </span>
+                                </td>
+                                <td>R$ 125,00</td>
+                                <td>
+                                    <span class="status">Concluída</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#0046</td>
+                                <td>Consumidor final</td>
+                                <td>15:18</td>
+                                <td>
+                                    <span class="metodo-pagamento">
+                                        <i data-lucide="banknote"></i>
+                                        Dinheiro
+                                    </span>
+                                </td>
+                                <td>R$ 45,50</td>
+                                <td>
+                                    <span class="status">Concluída</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>#0045</td>
+                                <td>Consumidor final</td>
+                                <td>14:56</td>
+                                <td>
+                                    <span class="metodo-pagamento">
+                                        <i data-lucide="qr-code"></i>
+                                        PIX
+                                    </span>
+                                </td>
+                                <td>R$ 72,00</td>
+                                <td>
+                                    <span class="status">Concluída</span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Inicialização dos ícones -->
+    <script>
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    </script>
+
+</body>
+
+</html>
